@@ -1,0 +1,1 @@
+Free offline tool for computing Lease Liability & ROU Asset under Ind AS 116. Features include PV calculation, escalation support, Indian FY grouping, and detailed amortisation schedules. Export professional reports to Excel, PDF, or CSV. Perfect for auditors and accountants.
